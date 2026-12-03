@@ -1,7 +1,7 @@
 ---
 title: "cleaning the dirtiest of the pipes"
 date: 2026-10-06
-draft: true
+draft: false
 summary: "trying to clean up those dirty pipes (study on CVE-2022-0847)"
 description: "deep dive on Dirty Pipe (CVE-2022-0847) and its inner workings"
 tags: ["research", "analysis"]
