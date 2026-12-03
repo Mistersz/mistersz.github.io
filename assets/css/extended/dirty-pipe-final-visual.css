@@ -1,0 +1,91 @@
+/* Visual-only edition of dirty-pipe(10).md. No other post affected. */
+:root { --dp-red:#bd4650; --dp-red-soft:rgba(189,70,80,.13); }
+body:has(#akira-dirty-pipe-visual) .post-content {font-size:17px;line-height:1.85;letter-spacing:0; overflow-wrap:break-word;}
+body:has(#akira-dirty-pipe-visual) .post-content p {margin:0 0 1.25em;}
+body:has(#akira-dirty-pipe-visual) .post-content h1 {font-size:clamp(1.8rem,3vw,2.25rem);line-height:1.28;letter-spacing:-.032em;margin:2.5em 0 .85em; padding-left:16px;border-left:3px solid var(--dp-red);}
+body:has(#akira-dirty-pipe-visual) .post-content h2 {font-size:clamp(1.5rem,2.5vw,1.85rem);line-height:1.35;letter-spacing:-.025em;margin:2.3em 0 .75em;}
+body:has(#akira-dirty-pipe-visual) .post-content h3 {font-size:clamp(1.22rem,2vw,1.45rem);line-height:1.4;margin:2em 0 .75em;}
+body:has(#akira-dirty-pipe-visual) .post-content :is(h1,h2,h3) code {font-size:.9em;}
+body:has(#akira-dirty-pipe-visual) .post-content hr {height:1px;border:0;background:var(--border);opacity:.75;margin:3rem 0;}
+body:has(#akira-dirty-pipe-visual) .post-content :is(.highlight, .chroma) {max-width:100%;}
+body:has(#akira-dirty-pipe-visual) .post-content :is(pre,.highlight pre,.chroma pre) {
+ font-size:15px!important;line-height:1.72!important; border:1px solid #34343b;
+ border-radius:12px;background:#1b1c21!important; padding:19px 21px!important;
+ box-shadow:0 8px 22px rgba(0,0,0,.15);overflow:auto;tab-size:4;max-width:100%;
+}
+body:has(#akira-dirty-pipe-visual) .post-content :is(pre code,.highlight code,.chroma code) {font-size:inherit!important;line-height:inherit!important;background:none!important;}
+body:has(#akira-dirty-pipe-visual) .post-content :is(p,li) code {font-size:.92em;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-source-note {
+ position:relative;display:flex;align-items:flex-start;gap:.65rem;
+ margin:-.55rem 0 1.8rem;padding:.82rem 1rem;
+ border:1px solid #34343b;background:#191a1f;border-radius:0 0 10px 10px;
+ color:var(--secondary);font-size:14px;line-height:1.55;overflow-wrap:anywhere;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-source-note:before {
+ content:'↗';font-size:17px;color:var(--dp-red);flex:none;line-height:1.2;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-source-note a {color:var(--primary);text-decoration-color:var(--dp-red);text-underline-offset:3px;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-outline {
+ margin:1.35rem 0 1.8rem; padding:1.05rem 1.3rem 1.05rem 2.6rem;
+ border:1px solid #35353c;border-left:3px solid var(--dp-red);
+ border-radius:9px;background:rgba(135,135,150,.055);font-size:16.5px;line-height:1.75;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-outline li {margin:.35rem 0;padding-left:.2rem;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-outline li::marker {color:#d56f76;font-variant-numeric:tabular-nums;}
+body:has(#akira-dirty-pipe-visual) .post-content :is(.dp-anomaly,.dp-primitive,.dp-observation) {
+ background:var(--dp-red-soft);border:1px solid rgba(189,70,80,.38);
+ border-left:4px solid var(--dp-red);border-radius:0 11px 11px 0;
+ padding:1.15rem 1.35rem;margin:1.4rem 0 1.8rem;font-size:17px;line-height:1.7;
+ white-space:pre-line;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-anomaly {font-family:Georgia,serif;font-size:21px;font-style:italic;color:var(--primary);}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-primitive {font-weight:650;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-observation {font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:15px;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-diagram {margin:1.65rem 0 1rem;padding:0;}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-diagram img {
+ margin:0 auto;display:block;width:100%;height:auto;max-width:100%;border:1px solid #303139;
+ border-radius:12px;background:#101115;box-shadow:0 14px 28px rgba(0,0,0,.22);
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram {margin:0 0 2rem;font-size:13px;color:var(--secondary);}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram summary {cursor:pointer;padding:.55rem .25rem;}
+/* A single horizontal overflow area, never nested vertical scrollbars. */
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram {
+  width:100%; max-width:100%; overflow:visible; margin: .35rem 0 2rem;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram > summary {
+  display:list-item; cursor:pointer; padding:.65rem .3rem; font-size:14px;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram > pre.dp-ascii {
+  display:block; box-sizing:border-box; width:100%; max-width:100%;
+  min-width:0; height:auto; max-height:none!important;
+  overflow-x:auto!important; overflow-y:hidden!important;
+  white-space:pre!important; overflow-wrap:normal!important; word-break:normal!important;
+  font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+  font-size:13.5px!important; line-height:1.65!important;
+  font-variant-ligatures:none; tab-size:4;
+  padding:1rem 1.2rem!important; margin:.15rem 0 0!important;
+}
+body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram > pre.dp-ascii code {
+  display:block; font:inherit!important; white-space:inherit!important;
+  padding:0!important; border:none!important;
+  background:transparent!important;
+  overflow:visible!important;
+}
+@media(max-width:680px) {
+ body:has(#akira-dirty-pipe-visual) .post-content .dp-raw-diagram > pre.dp-ascii {
+  font-size:12.5px!important; padding:.8rem .9rem!important;
+ }
+}
+body:has(#akira-dirty-pipe-visual) .post-content > p > img {border-radius:10px;border:1px solid #303139;max-width:100%;height:auto;}
+body:has(#akira-dirty-pipe-visual) .post-content > p:has(> img) {margin:1.65rem 0;}
+body:has(#akira-dirty-pipe-visual) .post-content > p:has(> img) img {display:block;margin:auto;}
+body:has(#akira-dirty-pipe-visual) .post-content > ul li {margin-bottom:.65em;}
+@media(max-width:680px){
+ body:has(#akira-dirty-pipe-visual) .post-content {font-size:16.5px;line-height:1.78;}
+ body:has(#akira-dirty-pipe-visual) .post-content :is(pre,.highlight pre,.chroma pre) {font-size:13.8px!important;padding:14px!important;}
+ body:has(#akira-dirty-pipe-visual) .post-content .dp-source-note {font-size:13.5px;padding:.7rem .85rem;}
+ body:has(#akira-dirty-pipe-visual) .post-content .dp-outline {font-size:15.5px;padding:.9rem .8rem .9rem 2rem;}
+ body:has(#akira-dirty-pipe-visual) .post-content .dp-diagram {overflow-x:auto;overscroll-behavior-inline:contain;}
+ body:has(#akira-dirty-pipe-visual) .post-content .dp-diagram img {width:760px;min-width:760px;max-width:none;}
+ body:has(#akira-dirty-pipe-visual) .post-content :is(.dp-anomaly,.dp-primitive,.dp-observation) {font-size:15.8px;padding:.95rem 1rem;}
+}

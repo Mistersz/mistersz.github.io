@@ -8,5 +8,4 @@ menu:
 ---
 Scheduele for next posts.
 
-
 {{< akira-upcoming >}}

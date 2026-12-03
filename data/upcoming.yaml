@@ -1,10 +1,8 @@
-# Add one entry per post you want to announce publicly.
-# Valid status values: planned, researching, drafting, reviewing, paused.
-# Delete the leading # marks to activate an entry. Titles here are EXAMPLES ONLY.
-# items:
-#   - title: "A future systems research post"
-#     area: "Linux kernel"
-#     status: "researching"
-#     summary: "Reading source and taking notes."
+# Upcoming posts shown by layouts/shortcodes/akira-upcoming.html.
+# Status values: planned, researching, drafting, reviewing, paused.
+items:
+  - title: "Investigating vmalloc(): Linux Kernel Virtual Memory Allocation"
+    area: "Linux kernel / Memory management"
+    status: "researching"
+    summary: "investigation of mm/vmalloc.c: how non-continuous virtual memory gets served"
 
-items: []

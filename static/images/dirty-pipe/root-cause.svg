@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1139" width="1500" role="img" aria-label="With this new info we now have:">
+<rect width="1500" height="1139" fill="#101115"/>
+<rect x="28" y="28" width="1444" height="1083" rx="20" fill="#121418" stroke="#303239"/>
+<text x="85" y="99" fill="#f5f0ec" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="700">With this new info we now have:</text>
+<path d="M85 120H1415" stroke="#33343b" stroke-width="2"/>
+<rect x="170" y="168" width="1250" height="264" rx="16" fill="#1b1d23" stroke="#34353d"/>
+<rect x="170" y="168" width="5" height="264" rx="3" fill="#bc4550"/>
+<circle cx="108" cy="210" r="21" fill="#bc4550"/>
+<text x="99" y="218" fill="#fff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">1</text>
+<text x="206" y="214" fill="#f5eded" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">i. A file with data, stored in the hard-drive</text>
+<text x="206" y="266" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">file data is loaded on the page cache for use, in our case, we will be given a direct reference to</text>
+<text x="206" y="301" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">its address so we can interact with it.</text>
+<text x="206" y="350" fill="#f19ea3" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600">Page cache reference.</text>
+<rect x="170" y="470" width="1250" height="264" rx="16" fill="#1b1d23" stroke="#34353d"/>
+<rect x="170" y="470" width="5" height="264" rx="3" fill="#bc4550"/>
+<circle cx="108" cy="512" r="21" fill="#bc4550"/>
+<text x="99" y="520" fill="#fff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">2</text>
+<text x="206" y="516" fill="#f5eded" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">ii. A program which reads the file&#x27;s content and redirects to a pipe via `splice()`</text>
+<text x="206" y="568" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">splice() ultimatelly invokes copy_page_to_iter_pipe() to initialize a pipe_buffer for storing the</text>
+<text x="206" y="603" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">contents of the file.</text>
+<text x="206" y="652" fill="#f19ea3" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600">Persistance of flag allowing subsequential writes to a page on a pipe_buffer.</text>
+<rect x="170" y="772" width="1250" height="299" rx="16" fill="#1b1d23" stroke="#34353d"/>
+<rect x="170" y="772" width="5" height="299" rx="3" fill="#bc4550"/>
+<circle cx="108" cy="814" r="21" fill="#bc4550"/>
+<text x="99" y="822" fill="#fff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">3</text>
+<text x="206" y="818" fill="#f5eded" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">iii. Writes to a pipe previously used</text>
+<text x="206" y="870" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">Writes on pipes happen on the page pointed by pipe_buffer. The behaviour of subsequential</text>
+<text x="206" y="905" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">writes vary depending on the initialized flags on pipe_buffer. Is possible for content to be</text>
+<text x="206" y="940" fill="#d2d2d7" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">appended if the PIPE_BUF_FLAG_CAN_MERGE is setted.</text>
+<text x="206" y="989" fill="#f19ea3" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600">Writes directly happen on the page pointed by pipe_buffer.</text>
+</svg>
